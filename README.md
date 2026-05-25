@@ -56,10 +56,9 @@ A lightweight companion CLI/Console utility tailored for rapid, automated FCM pu
 
 ## 📊 GitHub Analytics
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=az-coder-123&show_icons=true&theme=tokyonight&count_private=true" alt="Long's GitHub Stats" height="180px"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=az-coder-123&layout=compact&theme=tokyonight&hide=html,css" alt="Top Languages" height="180px"/>
-</p>
+![Long's GitHub Stats](https://github-readme-stats.vercel.app/api?username=az-coder-123&show_icons=true&theme=tokyonight&count_private=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=az-coder-123&layout=compact&theme=tokyonight&hide=html,css)
 
 ---
 
