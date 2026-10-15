@@ -18,6 +18,14 @@ Currently, my core focus revolves around empowering LLMs via the **Model Context
 
 ## 🚀 Featured Open Source Projects
 
+### ⚡️ High-Performance Desktop Workstations & Developer Tooling
+
+#### 🔹 [desk-droid](https://github.com/az-coder-123/desk-droid)
+A silky-smooth, low-latency (<20ms) Android screen mirroring and developer workstation engineered with **Flutter Desktop** for **macOS** over Wi-Fi & USB. Powered by `scrcpy-server` and Apple VideoToolbox hardware decoding up to 60–120 FPS, featuring an IDE-grade Logcat Console, Deep Link & Intent Dispatcher, 1-Click APK Sideloading, Finder-style File Explorer, and hardware MP4 screen recording.
+* **Keywords:** `Flutter Desktop`, `macOS`, `scrcpy`, `Android Screen Mirroring`, `Low Latency`, `Developer Workstation`
+
+---
+
 ### 🤖 AI Tooling & Model Context Protocol (MCP)
 
 #### 🔹 [sql-server-mcp](https://github.com/az-coder-123/sql-server-mcp)
