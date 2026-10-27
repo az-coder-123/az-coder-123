@@ -1,4 +1,4 @@
-# Hi there, I'm Nam Long (az-coder-123) 👋
+# Hi there, I'm azcoder (az-coder-123) 👋
 ### Senior Software Engineer & Solutions Architect
 
 I am a passionate Senior Software Developer with over 16 years of professional experience specializing in constructing robust cross-platform applications, optimizing developer workflows, and building deep integrations between AI Agents and Enterprise Data Systems. 
